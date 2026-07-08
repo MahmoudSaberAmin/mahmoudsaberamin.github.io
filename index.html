@@ -3,135 +3,237 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Mahmoud Saber | Senior Unity Multiplayer & AI Developer</title>
+
+    <meta name="description" content="Mahmoud Saber is a Senior Unity Developer with 11+ years of experience building multiplayer games, gameplay AI, and cross-platform experiences for Mobile, PC, and VR.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1 id="portfolio-title">Loading Profile</h1>
-        <p class="bio" id="portfolio-bio"></p>
-        <div class="links-container" id="portfolio-links"></div>
-    </header>
+<header>
+    <h1 id="portfolio-title">Loading...</h1>
 
-    <main>
-        <div class="grid" id="project-grid"></div>
-    </main>
+    <p class="bio" id="portfolio-bio"></p>
 
-    <div class="overlay" id="detail-overlay">
-        <div class="overlay-content">
-            <button class="close-btn" id="close-overlay">Close</button>
-            <h2 class="detail-title" id="detail-title">Project Title</h2>
-            <div class="detail-media" id="detail-media"></div>
-            <p class="detail-desc" id="detail-desc"></p>
-            <a class="store-btn" id="detail-store" href="#" target="_blank">Open Store Link</a>
-        </div>
+    <div class="links-container" id="portfolio-links"></div>
+</header>
+
+<main>
+    <div class="grid" id="project-grid"></div>
+</main>
+
+<div class="overlay" id="detail-overlay">
+
+    <div class="overlay-content">
+
+        <button class="close-btn" id="close-overlay">
+            Close
+        </button>
+
+        <h2 class="detail-title" id="detail-title">
+            Project
+        </h2>
+
+        <div class="detail-media" id="detail-media"></div>
+
+        <p class="detail-desc" id="detail-desc"></p>
+
+        <a
+            id="detail-store"
+            class="store-btn"
+            href="#"
+            target="_blank"
+        >
+            Learn More
+        </a>
+
     </div>
 
-    <script>
-        let projectsData = [];
+</div>
 
-        fetch('data.json')
-            .then(response => response.json())
-            .then(data => {
-                document.getElementById('portfolio-title').textContent = data.profile.name;
-                document.getElementById('portfolio-bio').textContent = data.profile.bio;
-                
-                // Render links
-                const linksContainer = document.getElementById('portfolio-links');
-                linksContainer.innerHTML = '';
-                data.profile.links.forEach(link => {
-                    const a = document.createElement('a');
-                    a.href = link.url;
-                    a.target = '_blank';
-                    a.className = 'profile-link';
-                    a.textContent = link.name;
-                    linksContainer.appendChild(a);
-                });
+<script>
 
-                projectsData = data.projects;
-                renderGrid(projectsData);
-            })
-            .catch(error => console.error('Error fetching data configuration:', error));
+let projectsData = [];
 
-        function renderGrid(projects) {
-            const grid = document.getElementById('project-grid');
-            grid.innerHTML = '';
+fetch("data.json")
+.then(response => response.json())
+.then(data=>{
 
-            projects.forEach((project, index) => {
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.onclick = () => openDetails(index);
+    document.getElementById("portfolio-title").textContent =
+        data.profile.name;
 
-                const imgHTML = project.gridImage 
-                    ? `<img class="card-img-placeholder" src="${project.gridImage}" alt="${project.title}">`
-                    : `<div class="card-img-placeholder">[ ${project.title} ]</div>`;
+    document.getElementById("portfolio-bio").textContent =
+        data.profile.bio;
 
-                card.innerHTML = `
-                    ${imgHTML}
-                    <h2>${project.title}</h2>
-                    <p>${project.shortDescription}</p>
-                `;
-                grid.appendChild(card);
-            });
-        }
+    const links =
+        document.getElementById("portfolio-links");
 
-        function parseYoutube(url) {
-            if (!url) return null;
-            let regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=|shorts\/)([^#\&\?]*).*/;
-            let match = url.match(regExp);
-            return (match && match[2].length === 11) ? match[2] : null;
-        }
+    links.innerHTML = "";
 
-        function openDetails(index) {
-            const project = projectsData[index];
-            document.getElementById('detail-title').textContent = project.title;
-            document.getElementById('detail-desc').textContent = project.longDescription;
+    data.profile.links.forEach(link=>{
 
-            const mediaContainer = document.getElementById('detail-media');
-            mediaContainer.innerHTML = '';
+        const a=document.createElement("a");
 
-            // Handle YouTube integration dynamically using iframe overlays
-            const ytId = parseYoutube(project.videoUrl);
-            if (ytId) {
-                const videoWrapper = document.createElement('div');
-                videoWrapper.className = 'video-wrapper';
-                videoWrapper.innerHTML = `
-                    <iframe src="https://www.youtube.com/embed/${ytId}" 
-                            frameborder="0" 
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen>
-                    </iframe>
-                `;
-                mediaContainer.appendChild(videoWrapper);
-            }
+        a.href=link.url;
+        a.target="_blank";
+        a.className="profile-link";
+        a.textContent=link.name;
 
-            // Handle store link injection states
-            const storeBtn = document.getElementById('detail-store');
-            if (project.storeUrl) {
-                storeBtn.href = project.storeUrl;
-                storeBtn.style.display = 'inline-block';
-            } else {
-                storeBtn.style.display = 'none';
-            }
+        links.appendChild(a);
 
-            document.getElementById('detail-overlay').style.display = 'block';
-            document.body.style.overflow = 'hidden';
-        }
+    });
 
-        document.getElementById('close-overlay').onclick = () => {
-            document.getElementById('detail-overlay').style.display = 'none';
-            document.body.style.overflow = 'auto';
-            document.getElementById('detail-media').innerHTML = ''; // Stop video playback
-        };
+    projectsData=data.projects;
 
-        window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                document.getElementById('detail-overlay').style.display = 'none';
-                document.body.style.overflow = 'auto';
-                document.getElementById('detail-media').innerHTML = '';
-            }
-        });
-    </script>
+    renderGrid(projectsData);
+
+})
+.catch(error=>console.error(error));
+
+function renderGrid(projects){
+
+    const grid=document.getElementById("project-grid");
+
+    grid.innerHTML="";
+
+    projects.forEach((project,index)=>{
+
+        const card=document.createElement("div");
+
+        card.className="card";
+
+        card.onclick=()=>openDetails(index);
+
+        const image=
+
+        project.gridImage ?
+
+        `<img
+            class="card-img-placeholder"
+            src="${project.gridImage}"
+            alt="${project.title}"
+        >`
+
+        :
+
+        `<div class="card-img-placeholder">
+            ${project.title}
+        </div>`;
+
+        card.innerHTML=`
+
+            ${image}
+
+            <h2>${project.title}</h2>
+
+            <p>${project.shortDescription}</p>
+
+        `;
+
+        grid.appendChild(card);
+
+    });
+
+}
+
+function parseYoutube(url){
+
+    if(!url) return null;
+
+    const regex=/^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=|shorts\/)([^#\&\?]*).*/;
+
+    const match=url.match(regex);
+
+    return match && match[2].length===11
+        ? match[2]
+        : null;
+
+}
+
+function openDetails(index){
+
+    const project=projectsData[index];
+
+    document.getElementById("detail-title").textContent=
+        project.title;
+
+    document.getElementById("detail-desc").textContent=
+        project.longDescription;
+
+    const media=
+        document.getElementById("detail-media");
+
+    media.innerHTML="";
+
+    const yt=parseYoutube(project.videoUrl);
+
+    if(yt){
+
+        const wrapper=document.createElement("div");
+
+        wrapper.className="video-wrapper";
+
+        wrapper.innerHTML=`
+
+            <iframe
+                src="https://www.youtube.com/embed/${yt}"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        `;
+
+        media.appendChild(wrapper);
+
+    }
+
+    const btn=document.getElementById("detail-store");
+
+    if(project.storeUrl){
+
+        btn.href=project.storeUrl;
+
+        btn.style.display="inline-block";
+
+    }
+
+    else{
+
+        btn.style.display="none";
+
+    }
+
+    document.getElementById("detail-overlay").style.display="block";
+
+    document.body.style.overflow="hidden";
+
+}
+
+function closeOverlay(){
+
+    document.getElementById("detail-overlay").style.display="none";
+
+    document.body.style.overflow="auto";
+
+    document.getElementById("detail-media").innerHTML="";
+
+}
+
+document
+.getElementById("close-overlay")
+.onclick=closeOverlay;
+
+window.addEventListener("keydown",(e)=>{
+
+    if(e.key==="Escape")
+
+        closeOverlay();
+
+});
+
+</script>
+
 </body>
 </html>

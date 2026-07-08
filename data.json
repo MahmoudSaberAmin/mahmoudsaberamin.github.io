@@ -1,85 +1,123 @@
 {
   "profile": {
     "name": "Mahmoud Saber",
-    "bio": "Senior Game Developer with over 10 years of experience specializing in cross-platform systems, data-driven architecture, custom physics, and robust multiplayer infrastructure across Mobile, PC, and VR.",
+    "bio": "Senior Unity Multiplayer & AI Developer with 11+ years of experience building games for Mobile, PC, and VR. My main focus is multiplayer architecture and gameplay AI, including state machines, behaviour trees, and data-driven systems that are reliable, scalable, and easy to extend.",
     "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mahmoud-saber-738118114" },
-      { "name": "itch.io", "url": "https://mahmoudsaberamin.itch.io/" },
-      { "name": "Email", "url": "mailto:mahmoud.saber.amin@gmail.com" }
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mahmoud-saber-738118114"
+      },
+      {
+        "name": "itch.io",
+        "url": "https://mahmoudsaberamin.itch.io/"
+      },
+      {
+        "name": "Email",
+        "url": "mailto:mahmoud.saber.amin@gmail.com"
+      }
     ]
   },
+
   "projects": [
+
     {
       "title": "Monsters' Gambits",
-      "shortDescription": "PC tactical card game featuring infinite strategies on procedural chess fields, published on Steam.",
-      "longDescription": "Built a scalable data-driven monster fusion matrix handling complex combinations for over 300 unique creatures. Engineered turn-based strategy mechanics over randomized chess-board fields with custom grid pathfinding, automated trap triggers, and dynamic combat ability stack evaluation pipelines.",
+      "shortDescription": "<mark>[Steam/ Google Play]</mark> Tactical card strategy game built around procedural chess boards and hundreds of unique monster combinations.",
+
+      "longDescription": "As Co-founder and Lead Developer, I built the core gameplay systems behind Monsters' Gambits. My work included the monster fusion system, procedural board generation, combat mechanics, abilities, and AI. The biggest challenge was designing systems that stayed flexible as the number of monsters and gameplay interactions continued to grow.",
+
       "gridImage": "imgs/mg_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=I2-wN2k3no0",
       "storeUrl": "https://store.steampowered.com/app/2365060/Monsters_Gambits/"
     },
+
     {
       "title": "Team Up VR",
-      "shortDescription": "Immersive multiplayer VR deathmatch arena game deployed on Steam.",
-      "longDescription": "Designed performance-critical VR interaction systems for custom physics weaponry, realistic object manipulation, and head/hand spatial tracking. Optimized asynchronous network state replication and GPU frame-timing barriers to ensure clean, high-framerate multiplayer performance avoiding simulation sickness.",
+      "shortDescription": "<mark>[Steam]</mark> Multiplayer VR shooter focused on responsive networking and immersive interactions.",
+
+      "longDescription": "I developed multiplayer gameplay systems, VR interactions, and performance optimizations for SteamVR. The goal was to make weapons, physics, and player movement feel responsive while maintaining the frame rate required for a comfortable VR experience.",
+
       "gridImage": "imgs/tu_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=eqhYOv9vNbw",
       "storeUrl": "https://store.steampowered.com/app/916390/Team_Up_VR_Beta/"
     },
+
     {
       "title": "Megatronics",
-      "shortDescription": "2D action-platformer fighting game showcasing complex multi-state transformation physics engines.",
-      "longDescription": "Programmed clean, highly responsive 2D physics controllers managing immediate state transformations between free aerial flight mechanics and heavy grounded combat vehicles. Engineered custom collision matrices, complex layer filtering, frame-perfect fighting input execution queues, and hierarchical enemy AI behavior trees.",
+      "shortDescription": "<mark>[Google Play]</mark> 2D action platformer featuring transformable combat mechanics and gameplay AI.",
+
+      "longDescription": "I created the player controller, transformation system, custom physics, and enemy AI. Each playable form shared the same foundation while offering completely different gameplay, making the state machine one of the most interesting parts of the project.",
+
       "gridImage": "imgs/mega_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=bi7o990ysvE",
       "storeUrl": ""
     },
+
     {
       "title": "Basra",
-      "shortDescription": "Cross-platform mobile card game featuring seamless multiplayer networking and deterministic smart AI bots.",
-      "longDescription": "Implemented lightweight asynchronous online multiplayer matchmaking alongside a zero-latency local area network (LAN) mode. Engineered deterministic smart bot behavior routines managing card-counting probability metrics. Optimized UI rendering configurations for frame-rate stable interaction states, responsive touch handling, and smooth physical card layouts.",
+      "shortDescription": "<mark>[iOS/ Google Play]</mark>  Online mobile card game with multiplayer and intelligent AI opponents.",
+
+      "longDescription": "I implemented both online multiplayer and AI opponents. Rather than relying on hidden information, the AI evaluated the game state, tracked played cards, and made decisions using the same information available to the player.",
+
       "gridImage": "imgs/basra_web_1.jpg",
       "videoUrl": "https://www.youtube.com/shorts/tCN4ogBTRY4",
       "storeUrl": "https://joybeatgames.itch.io/basra"
     },
+
     {
       "title": "Trix",
-      "shortDescription": "High-traffic competitive online card game optimized for stable real-time mobile scaling.",
-      "longDescription": "Built robust real-time network synchronization layouts configured to maintain tight structural sync under fluctuating or high-latency mobile connectivity environments. Engineered efficient game loop state validation structures to scale reliably across broad regional concurrency workloads.",
+      "shortDescription": "<mark>[iOS/ Google Play]</mark> Competitive multiplayer card game built for unreliable mobile networks.",
+
+      "longDescription": "My primary responsibility was the networking layer. I built systems that kept matches synchronized under unstable mobile connections while keeping gameplay responsive and reliable for players.",
+
       "gridImage": "imgs/trix_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=X--kUnY4E30",
       "storeUrl": ""
     },
+
     {
       "title": "Baloot Next Gen",
-      "shortDescription": "Online 3D multiplayer card game built for high-performance mobile devices.",
-      "longDescription": "Engineered the interactive mobile rendering presentation workflow alongside automated visual card layouts within a 3D environment canvas. Managed server-authoritative logic state synchronization frameworks to achieve high-fidelity rendering efficiency alongside network threat verification protocols.",
+      "shortDescription": "<mark>[Google Play]</mark>  3D multiplayer card game developed for mobile devices.",
+
+      "longDescription": "I designed multiplayer gameplay, server synchronization, and gameplay presentation. The focus was delivering a polished 3d card playing experience while maintaining good performance across a wide range of mobile devices specially low end devices.",
+
       "gridImage": "imgs/baloot_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=1-yrK_NEXgA",
       "storeUrl": ""
     },
+
     {
       "title": "The Micro Business Game",
-      "shortDescription": "Complex economic simulation built for institutional enterprise mobile deployment with the Sparkassenstiftung.",
-      "longDescription": "Programmed an intricate, deterministic mathematical engine regulating resource tracking, accounting matrices, supply-chain logistics, and dynamic macro-economic conditions. Maintained structural codebase encapsulation matching complex educational simulation criteria across production builds.",
+      "shortDescription": "<mark>[iOS/ Google Play]</mark>  Educational business simulation developed with Sparkassenstiftung.",
+
+      "longDescription": "I developed the simulation systems that drive the business logic, finance, production, and resource management. Accuracy and maintainability were just as important as performance because the project was designed as an educational platform.",
+
       "gridImage": "imgs/mbg_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=NepzIoike_E",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.sparkasse.thebusinessgame"
     },
+
     {
       "title": "The Savings Game",
-      "shortDescription": "Data-driven budgeting and financial tracking simulation running across multi-decade runtime metrics.",
-      "longDescription": "Engineered multi-layered calculation structures simulating 36 years of financial modeling, macro budgeting, structural asset changes, and enterprise business scaling loops. Optimized lightweight data storage and serialization structures matching targeted global distribution profiles.",
+      "shortDescription": "<mark>[iOS/ Google Play]</mark>  Financial simulation game built around long-term budgeting and planning.",
+
+      "longDescription": "I built the core simulation responsible for tracking financial growth over decades of gameplay. The project focused on reliable calculations, efficient data handling, and fast execution on mobile devices.",
+
       "gridImage": "imgs/savings_web_1.jpg",
       "videoUrl": "",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.sparkasse.savingsgame"
     },
+
     {
       "title": "Historica",
-      "shortDescription": "Educational tablet-optimized sandbox battle simulator featuring dynamic parameter timelines.",
-      "longDescription": "Developed an advanced simulation sandbox system enabling users to modify tactical landscape variables, reconstruct historical deployment layouts from scratch, and compute changing consequence tracks across a scalable, multithreaded simulation unit timeline.",
+      "shortDescription": "<mark>[Google Play, made for Tablets]</mark>  Historical battle sandbox designed for education and experimentation.",
+
+      "longDescription": "I developed the gameplay systems that allow users to recreate historical battles, adjust battlefield conditions, and immediately see the results of their decisions. The emphasis was flexibility rather than scripted gameplay.",
+
       "gridImage": "imgs/historica_web_1.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=rMYvyc-8gjM",
       "storeUrl": ""
     }
+
   ]
 }

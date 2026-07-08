@@ -281,6 +281,27 @@ main {
     max-width: 750px;
 }
 
+::selection {
+  background-color: yellow;
+  color: black; /* Changes text color for better contrast */
+  font-weight: bold;
+}
+
+/* Required for Mozilla Firefox compatibility */
+::-moz-selection {
+  background-color: yellow;
+  color: black;
+  font-weight: bold;
+}
+
+mark {
+  background-color: yellow;
+  color: #000000;
+  font-weight: bold;
+}
+
+
+
 /* Layout Compactor */
 @media (max-width: 600px) {
     body {
