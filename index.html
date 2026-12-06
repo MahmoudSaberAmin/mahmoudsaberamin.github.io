@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahmoud Saber | Senior Unity Multiplayer & AI Developer</title>
+    <title>Mahmoud Saber | Senior Game Multiplayer & Gameplay AI Developer</title>
 
-    <meta name="description" content="Mahmoud Saber is a Senior Unity Developer with 11+ years of experience building multiplayer games, gameplay AI, and cross-platform experiences for Mobile, PC, and VR.">
+    <meta name="description" content="Mahmoud Saber is a Senior Game Developer with 12+ years of experience building multiplayer games, gameplay AI, and cross-platform experiences for Mobile, PC, and VR.">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -125,12 +125,11 @@ function renderGrid(projects){
 
             ${image}
 
-            <h2>${project.title}</h2>
+            <h2>${project.title} <span class="link-icon">↗</span></h2>
 
             <p>${project.shortDescription}</p>
 
         `;
-
         grid.appendChild(card);
 
     });
@@ -151,7 +150,14 @@ function parseYoutube(url){
 
 }
 
+window.addEventListener("popstate", () => {
+    closeOverlay();
+});
+
 function openDetails(index){
+
+
+    history.pushState({ detailOpen: true }, "");
 
     const project=projectsData[index];
 
@@ -213,6 +219,9 @@ function openDetails(index){
 
 function closeOverlay(){
 
+if (history.state?.detailOpen) {
+    history.back();
+}
     document.getElementById("detail-overlay").style.display="none";
 
     document.body.style.overflow="auto";

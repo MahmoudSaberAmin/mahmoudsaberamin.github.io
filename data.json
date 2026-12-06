@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Mahmoud Saber",
-    "bio": "Senior Unity Multiplayer & AI Developer with 11+ years of experience building games for Mobile, PC, and VR. My main focus is multiplayer architecture and gameplay AI, including state machines, behaviour trees, and data-driven systems that are reliable, scalable, and easy to extend.",
+    "bio": "Senior Game Developer with 12+ years of professional experience.\nShipped 10+ complete games and contributed to many other projects, specialising in Multiplayer and Gameplay AI across Mobile, PC, and VR.\nI have experience with several game engines and technology stacks, with Unity being my primary area of expertise. I have also worked with Godot and Unreal Engine.\nMy main areas of expertise include:\n* Multiplayer Architecture: Photon PUN, Fusion, Voice, Unity UNet, Mirror, and Nakama.\n* DevOps & Scalability: AWS, Docker, Kubernetes, and horizontal scaling.\n* Tools Development: Custom inspectors, Odin, xNode, and custom sequencing systems.\n* Gameplay AI: State machines, behaviour trees (Behavior Designer, NodeCanvas, and Unity Behavior Graph).\nI also build flexible, maintainable systems that make development and experimentation easier. This includes converting designer-friendly Excel sheets into structured game data using ScriptableObjects, making gameplay experimentation and balancing faster and easier.",
     "links": [
       {
         "name": "LinkedIn",

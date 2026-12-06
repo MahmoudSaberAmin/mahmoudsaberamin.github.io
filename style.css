@@ -1,18 +1,18 @@
 :root {
-    --bg: #0b0d10;            /* Rich Obsidian Black canvas */
-    --card-bg: #14181f;       /* Deep Charcoal for structural contrast */
-    --card-hover: #1b212a;    /* Lighter charcoal for crisp interactive states */
+    --bg: #a1a85d;            /* Rich Obsidian Black canvas */
+    --card-bg: hsl(50, 26%, 32%);       /* Deep Charcoal for structural contrast */
+    --card-hover: #9e9671;    /* Lighter charcoal for crisp interactive states */
     --text: #ffffff;          /* Pure White for maximum readability */
-    --text-muted: #8b99ae;    /* Steel Blue/Gray for subheadings and details */
-    --border: #222933;        /* Subtle sleek border line */
+    --text-muted: #fffffd;    /* Steel Blue/Gray for subheadings and details */
+    --border: #384558;        /* Subtle sleek border line */
     
     /* Neon Cyber-Midori Accent */
-    --accent: #00ff87;        
-    --accent-glow: rgba(0, 255, 135, 0.15);
+    --accent: #888b5c;        
+    --accent-glow: rgba(96, 119, 109, 0.15);
     
-    --card-radius: 24px;      /* Ultra-modern rounded framing */
-    --btn-radius: 12px;
-    --line-weight: 1.5px;
+    --card-radius: 4px;      /* Ultra-modern rounded framing */
+    --btn-radius: 8px;
+    --line-weight: 2px;
 }
 
 * {
@@ -34,8 +34,8 @@ body {
 header {
     max-width: 1200px;
     margin: 0 auto 5rem auto;
-    border-left: 3px solid var(--accent);
-    padding-left: 1.5rem;
+    border-left: 2px solid var(--accent);
+    padding-left: 1.2rem;
 }
 
 header h1 {
@@ -51,11 +51,12 @@ header h1 {
 }
 
 header .bio {
-    font-size: 1.25rem;
-    max-width: 700px;
+    font-size: 1.15rem;
+    max-width: 800px;
     color: var(--text-muted);
-    font-weight: 400;
+    font-weight: 350;
     margin-bottom: 1.5rem;
+    white-space: pre-line;
 }
 
 .links-container {
@@ -94,7 +95,7 @@ main {
     background: var(--card-bg);
     border: var(--line-weight) solid var(--border);
     border-radius: var(--card-radius);
-    padding: 2.25rem;
+    padding: 2rem;
     cursor: pointer;
     display: flex;
     flex-direction: column;
@@ -148,8 +149,8 @@ main {
 }
 
 .card h2 {
-    font-size: 1.6rem;
-    font-weight: 800;
+    font-size: 1.35rem;
+    font-weight: 720;
     text-transform: uppercase;
     margin-bottom: 0.6rem;
     letter-spacing: -0.02em;
@@ -282,20 +283,20 @@ main {
 }
 
 ::selection {
-  background-color: yellow;
+  background-color: darkkhaki;
   color: black; /* Changes text color for better contrast */
   font-weight: bold;
 }
 
 /* Required for Mozilla Firefox compatibility */
 ::-moz-selection {
-  background-color: yellow;
+  background-color: darkkhaki;
   color: black;
   font-weight: bold;
 }
 
 mark {
-  background-color: yellow;
+  background-color: darkkhaki;
   color: #000000;
   font-weight: bold;
 }
@@ -331,4 +332,18 @@ mark {
         margin-bottom: 2.5rem;
         display: inline-block;
     }
+}
+
+
+.link-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    font-size: 0.8em;
+    opacity: 0.55;
+    margin-left: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
 }
