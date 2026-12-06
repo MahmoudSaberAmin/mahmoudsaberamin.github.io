@@ -1,10 +1,10 @@
 :root {
     --bg: #a1a85d;            /* Rich Obsidian Black canvas */
-    --card-bg: hsl(50, 26%, 32%);       /* Deep Charcoal for structural contrast */
+    --card-bg: hsla(50, 26%, 32%, 0.432);       /* Deep Charcoal for structural contrast */
     --card-hover: #9e9671;    /* Lighter charcoal for crisp interactive states */
     --text: #ffffff;          /* Pure White for maximum readability */
     --text-muted: #fffffd;    /* Steel Blue/Gray for subheadings and details */
-    --border: #384558;        /* Subtle sleek border line */
+    --border: #4f6133;        /* Subtle sleek border line */
     
     /* Neon Cyber-Midori Accent */
     --accent: #888b5c;        
@@ -95,7 +95,7 @@ main {
     background: var(--card-bg);
     border: var(--line-weight) solid var(--border);
     border-radius: var(--card-radius);
-    padding: 2rem;
+    /* padding: 1rem; */
     cursor: pointer;
     display: flex;
     flex-direction: column;
@@ -105,6 +105,8 @@ main {
                 border-color 0.3s ease, 
                 box-shadow 0.3s ease;
 }
+
+
 
 .card:hover {
     background-color: var(--card-hover);
@@ -152,13 +154,19 @@ main {
     font-size: 1.35rem;
     font-weight: 720;
     text-transform: uppercase;
-    margin-bottom: 0.6rem;
+    /* margin-bottom: 0.6rem; */
     letter-spacing: -0.02em;
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+
 }
 
 .card p {
     font-size: 1rem;
     color: var(--text-muted);
+    padding: 1rem;
+    /* padding-right: 1rem; */
 }
 
 /* Immersive Frosted Dark Overlay Screen */
@@ -347,3 +355,9 @@ mark {
     border: 1px solid rgba(255, 255, 255, 0.4);
     border-radius: 50%;
 }
+
+
+/* body {
+    background-image: url("https://www.transparenttextures.com/patterns/noise.png");
+    background-repeat: repeat;
+} */
